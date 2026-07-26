@@ -2,6 +2,7 @@
 <html lang="en" class="h-100">
   <head>
   <!-- Global site tag (gtag.js) - Google Analytics -->
+   <!--
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-FNDDB7LV9J"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -9,13 +10,13 @@
   gtag('js', new Date());
 
   gtag('config', 'G-FNDDB7LV9J');
-</script>
+</script>-->
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
     <meta name="description" content="">
     <meta name="author" content="Mark Otto, Jacob Thornton, and Bootstrap contributors">
     <meta name="generator" content="Jekyll v4.1.1">
-    <title>Escape to Moscow</title>
+    <title>Sky Trek Tales</title>
 
     <!-- Bootstrap core CSS -->
 <link href="./bootstrap/bootstrap.min.css" rel="stylesheet">
@@ -137,19 +138,46 @@
   </header>
 
   <main class="px-3">
-    <h1>Escape To Moscow</h1>
-    <p class="lead">Escape to Moscow is a famous visual novel in modern Russian setting.</p>
-    <p class="lead">A story about a guy, a girl he met, and their adventure. Freelance IT specialist Semyon meet a girl from Dagestan on the Internet. However, their relationship quickly grow over the regular chatting - he decides to help her run away from home. That is how their amazing adventure begins.</p>
+    <h1>Sky Trek Tales</h1>
+    <p class="lead">Sky Trek Tales is an third-person online multiplayer space simulator. Explore endless space, collect flying containers, shoot other players!</p>
+    <p class="lead"> The game is free to play. No download required. You can play from your PC or any mobile device. Just open the browser and play.</p>
     <p class="lead">
-      <a href="https://play.google.com/store/apps/details?id=fishrungames.escapetomoscow" class="btn btn-lg btn-secondary fw-bold border-white etm-button">Google Play</a> 
-      <a href="https://store.steampowered.com/app/1484960/_/" class="btn btn-lg btn-secondary fw-bold border-white etm-button">Steam</a>
-      <a href="https://escapetomoscow.com/game" class="btn btn-lg btn-secondary fw-bold border-white etm-button">Play Online</a>
+      <a href="https://skytrektales.fishrungames.com/game/v0.1/" class="btn btn-lg btn-secondary fw-bold border-white etm-button">Play Online</a>
     </p>
-	<p class="lead">Also, check out the sequel - <b><a href="https://escapetomoscow.com/part2" class="link-color">Escape to Moscow2</a></b>.</p>
+    <div class="container mt-5">
+      <div class="row justify-content-center">
+        <div class="col-12 mb-3">
+          <h2 class="h4">Screenshots</h2>
+        </div>
+        <div class="col-12 col-md-4 mb-3">
+          <img src="./assets/scr1_small.jpg" alt="Sky Trek Tales screenshot 1"
+               class="img-fluid rounded shadow-sm"
+               style="cursor: pointer; border: 3px solid #5bc0de;"
+               onclick="openScreenshot('./assets/scr1.jpg')">
+        </div>
+        <div class="col-12 col-md-4 mb-3">
+          <img src="./assets/scr2_small.jpg" alt="Sky Trek Tales screenshot 2"
+               class="img-fluid rounded shadow-sm"
+               style="cursor: pointer; border: 3px solid #5bc0de;"
+               onclick="openScreenshot('./assets/scr2.jpg')">
+        </div>
+        <div class="col-12 col-md-4 mb-3">
+          <img src="./assets/scr3_small.jpg" alt="Sky Trek Tales screenshot 3"
+               class="img-fluid rounded shadow-sm"
+               style="cursor: pointer; border: 3px solid #5bc0de;"
+               onclick="openScreenshot('./assets/scr3.jpg')">
+        </div>
+      </div>
+    </div>
   </main>
 
   <footer class="mt-auto text-white-50">
-    <p class="text-white">Fish Run Games - <script type="text/javascript">document.write(new Date().getFullYear());</script></p></footer>
+    <p class="text-white">
+      Fish Run Games -
+      <script type="text/javascript">document.write(new Date().getFullYear());</script>
+       ⸱ <a href="/privacy/" class="link-color">Privacy Policy</a> ⸱ <a href="/contact/" class="link-color">Contact us</a>
+    </p>
+  </footer>
 </div>
 </main><!-- /.container -->
 <div class="nk-cookie-banner alert alert-dark text-center mb-0" role="alert">
@@ -159,6 +187,34 @@
     I Got It
   </button>
 </div>
+<div class="modal fade" id="screenshotModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered modal-xl">
+    <div class="modal-content bg-dark">
+      <div class="modal-body p-0 text-center">
+        <img id="screenshotModalImg" src="" alt="Sky Trek Tales screenshot"
+             class="img-fluid"
+             style="max-width: 90vw; max-height: 90vh;">
+      </div>
+    </div>
+  </div>
+</div>
 <script src="bootstrap/bootstrap.bundle.min.js"></script>
+<script>
+  function openScreenshot(src) {
+    var img = document.getElementById('screenshotModalImg');
+    if (img) {
+      img.src = src;
+    }
+    if (window.bootstrap && bootstrap.Modal) {
+      var modalEl = document.getElementById('screenshotModal');
+      if (modalEl) {
+        var modal = bootstrap.Modal.getOrCreateInstance(modalEl);
+        modal.show();
+      }
+    } else {
+      window.location.href = src;
+    }
+  }
+</script>
 </body>
 </html>
